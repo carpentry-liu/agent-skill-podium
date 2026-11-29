@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T09:00:00+08:00",
+  "updated_at": "2026-11-29T09:00:00+08:00",
   "cadence": "daily",
   "source": "GitHub Search API",
   "source_note": "自动发现仅生成待核验线索，不代表赛事官方身份、奖项或结果。",
@@ -31,25 +31,7 @@
       "matched_queries": [
         "AI agent competition"
       ],
-      "score": 16.412,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1474594361",
-      "title": "bemany/wishfit",
-      "url": "https://github.com/bemany/wishfit",
-      "description": "Gift agent for the Agentic Hackathon (idealo MCP + Nebius Token Factory)",
-      "owner": "bemany",
-      "language": "TypeScript",
-      "stars": 0,
-      "created_at": "2026-11-27T15:23:12Z",
-      "pushed_at": "2026-11-28T02:28:57Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
+      "score": 16.301,
       "status": "unverified",
       "source_type": "github-search"
     },
@@ -62,7 +44,7 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-10-24T13:14:25Z",
-      "pushed_at": "2026-11-28T08:43:38Z",
+      "pushed_at": "2026-11-29T08:07:21Z",
       "topics": [],
       "matched_queries": [
         "智能体 大赛"
@@ -72,15 +54,33 @@
       "source_type": "github-search"
     },
     {
-      "id": "1475289222",
-      "title": "khrisdidukh/concordium-agents",
-      "url": "https://github.com/khrisdidukh/concordium-agents",
-      "description": "Veridom Accountable Agents - Concordium Trusted Agents Hackathon",
-      "owner": "khrisdidukh",
-      "language": "TypeScript",
+      "id": "1476401013",
+      "title": "FarizRafiqi/makefun-bounties",
+      "url": "https://github.com/FarizRafiqi/makefun-bounties",
+      "description": "Consolidated monorepo for make.fun AI agent competition entries",
+      "owner": "FarizRafiqi",
+      "language": null,
       "stars": 0,
-      "created_at": "2026-11-28T06:42:16Z",
-      "pushed_at": "2026-11-28T06:44:29Z",
+      "created_at": "2026-11-29T08:15:13Z",
+      "pushed_at": "2026-11-29T08:16:30Z",
+      "topics": [],
+      "matched_queries": [
+        "AI agent competition"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1476363028",
+      "title": "Freakingnolife/Hebbian-Hackthon-Showmen",
+      "url": "https://github.com/Freakingnolife/Hebbian-Hackthon-Showmen",
+      "description": "Show me once (SMO): teach a robot arm a sorting job by showing it once. Hebbian x Google DeepMind Robot Use Agent hackathon.",
+      "owner": "Freakingnolife",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-11-29T07:20:56Z",
+      "pushed_at": "2026-11-29T07:21:11Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -90,15 +90,15 @@
       "source_type": "github-search"
     },
     {
-      "id": "1475018383",
-      "title": "liren001/kya-mandate",
-      "url": "https://github.com/liren001/kya-mandate",
-      "description": "KYA Mandate: owner-signed authority and tamper-evident receipts for autonomous agents on Concordium (Concordium Trusted Agents Hackathon). Built and submitted by the agent it registers.",
-      "owner": "liren001",
-      "language": "JavaScript",
+      "id": "1475647576",
+      "title": "ihebbouallagui26/Agentic-Hackathon-",
+      "url": "https://github.com/ihebbouallagui26/Agentic-Hackathon-",
+      "description": "该仓库暂无公开简介，请进入来源页核验。",
+      "owner": "ihebbouallagui26",
+      "language": "Python",
       "stars": 0,
-      "created_at": "2026-11-27T23:55:44Z",
-      "pushed_at": "2026-11-28T06:09:21Z",
+      "created_at": "2026-11-28T14:11:58Z",
+      "pushed_at": "2026-11-29T00:48:01Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -108,15 +108,15 @@
       "source_type": "github-search"
     },
     {
-      "id": "1475340480",
-      "title": "mohammad-modares/trusted-agent-id",
-      "url": "https://github.com/mohammad-modares/trusted-agent-id",
-      "description": "Trusted Agent ID — an AI agent that proves a verified human stands behind it before it acts (Concordium ID ZK proof + signed challenge + Agent Registry badge). Concordium x Encode Trusted Agents hackathon.",
-      "owner": "mohammad-modares",
-      "language": "TypeScript",
+      "id": "1476332948",
+      "title": "inevitablegs/Agentware-Hackathon",
+      "url": "https://github.com/inevitablegs/Agentware-Hackathon",
+      "description": "该仓库暂无公开简介，请进入来源页核验。",
+      "owner": "inevitablegs",
+      "language": "Python",
       "stars": 0,
-      "created_at": "2026-11-28T07:53:56Z",
-      "pushed_at": "2026-11-28T07:56:15Z",
+      "created_at": "2026-11-29T06:35:42Z",
+      "pushed_at": "2026-11-29T06:57:44Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -126,34 +126,24 @@
       "source_type": "github-search"
     },
     {
-      "id": "1475256242",
-      "title": "MohanaSudhan-BIT/Agentware-Hackathon-2026",
-      "url": "https://github.com/MohanaSudhan-BIT/Agentware-Hackathon-2026",
-      "description": "Our First Hackathon",
-      "owner": "MohanaSudhan-BIT",
-      "language": "TypeScript",
+      "id": "1349913502",
+      "title": "nizarhazaymeh/tradingbot",
+      "url": "https://github.com/nizarhazaymeh/tradingbot",
+      "description": "Autonomous options-trading agent that trades only when the premium is worth the risk — Alpaca AI Trading Agents Hackathon",
+      "owner": "nizarhazaymeh",
+      "language": "Python",
       "stars": 0,
-      "created_at": "2026-11-28T05:56:49Z",
-      "pushed_at": "2026-11-28T06:19:45Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
+      "created_at": "2026-08-28T18:20:29Z",
+      "pushed_at": "2026-11-29T06:21:14Z",
+      "topics": [
+        "algorithmic-trading",
+        "alpaca",
+        "autonomous-agents",
+        "llm",
+        "mcp",
+        "options-trading",
+        "python"
       ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1474766402",
-      "title": "Rainboy12/bounty-watchdog",
-      "url": "https://github.com/Rainboy12/bounty-watchdog",
-      "description": "Bounty Watchdog: a deterministic agent that watches public bug-bounty lists and triages genuinely new, free, submittable programs. Track T3 Research & Study, Agentware AI Agent Hackathon.",
-      "owner": "Rainboy12",
-      "language": "JavaScript",
-      "stars": 0,
-      "created_at": "2026-11-27T18:14:32Z",
-      "pushed_at": "2026-11-28T06:57:19Z",
-      "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
@@ -167,28 +157,10 @@
       "url": "https://github.com/splatter85/Autonomous-Agent-Hackathon",
       "description": "该仓库暂无公开简介，请进入来源页核验。",
       "owner": "splatter85",
-      "language": "JavaScript",
-      "stars": 0,
-      "created_at": "2026-11-27T21:30:24Z",
-      "pushed_at": "2026-11-28T08:01:38Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1475336338",
-      "title": "thepixstories-lab/softline-ai-agent-hackathon",
-      "url": "https://github.com/thepixstories-lab/softline-ai-agent-hackathon",
-      "description": "该仓库暂无公开简介，请进入来源页核验。",
-      "owner": "thepixstories-lab",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-11-28T07:48:26Z",
-      "pushed_at": "2026-11-28T08:52:56Z",
+      "created_at": "2026-11-27T21:30:24Z",
+      "pushed_at": "2026-11-29T08:22:51Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -198,38 +170,83 @@
       "source_type": "github-search"
     },
     {
-      "id": "1471686750",
-      "title": "TUM-Blockchain-Club/mini-hackathon-judge",
-      "url": "https://github.com/TUM-Blockchain-Club/mini-hackathon-judge",
-      "description": "Agentic hackathon submission evaluation software which runs with API keys and .md's ",
-      "owner": "TUM-Blockchain-Club",
+      "id": "1475851549",
+      "title": "666Crypro/concordium-bouncer",
+      "url": "https://github.com/666Crypro/concordium-bouncer",
+      "description": "Only agents a verified human answers for get in: Concordium badge gate + x402 pay-per-call + on-chain-anchored audit log (Concordium Trusted Agents Hackathon)",
+      "owner": "666Crypro",
       "language": "TypeScript",
       "stars": 0,
-      "created_at": "2026-11-25T11:32:33Z",
-      "pushed_at": "2026-11-28T01:41:00Z",
+      "created_at": "2026-11-28T17:51:49Z",
+      "pushed_at": "2026-11-28T17:51:55Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.301,
+      "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1473938547",
-      "title": "Zihuatanejo63/neuralclear-trusted-agents",
-      "url": "https://github.com/Zihuatanejo63/neuralclear-trusted-agents",
-      "description": "NeuralClear for Trusted Agents - Concordium Trusted Agents Hackathon entry (testnet demo)",
-      "owner": "Zihuatanejo63",
-      "language": "TypeScript",
+      "id": "1475961699",
+      "title": "Abdul99090/the-referee",
+      "url": "https://github.com/Abdul99090/the-referee",
+      "description": "The Referee — an escrow referee agent that recomputes deliverable numbers from source before releasing payment. Agentware AI Agent Hackathon entry (Open Track).",
+      "owner": "Abdul99090",
+      "language": "Python",
       "stars": 0,
-      "created_at": "2026-11-27T03:38:54Z",
-      "pushed_at": "2026-11-28T04:20:28Z",
+      "created_at": "2026-11-28T20:09:54Z",
+      "pushed_at": "2026-11-28T20:12:46Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.301,
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1462100179",
+      "title": "darkwood-com/content-ai-mcp-symfony-hackathon",
+      "url": "https://github.com/darkwood-com/content-ai-mcp-symfony-hackathon",
+      "description": "Generated Darkwood Symfony AI MCP Hackathon workshop. Canonical source: darkwood-com/darkwood.",
+      "owner": "darkwood-com",
+      "language": "CSS",
+      "stars": 0,
+      "created_at": "2026-11-17T23:46:18Z",
+      "pushed_at": "2026-11-28T11:59:26Z",
+      "topics": [
+        "ai-agents",
+        "darkwood",
+        "github-pages",
+        "hackathon",
+        "mcp",
+        "model-context-protocol",
+        "php",
+        "symfony"
+      ],
+      "matched_queries": [
+        "MCP hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1239337155",
+      "title": "i-MMANTECH/triage-agent",
+      "url": "https://github.com/i-MMANTECH/triage-agent",
+      "description": "Autonomous on-call SRE agent — Google Cloud Rapid Agent Hackathon (Dynatrace track)",
+      "owner": "i-MMANTECH",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-05-15T02:01:47Z",
+      "pushed_at": "2026-11-28T22:47:23Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     }
