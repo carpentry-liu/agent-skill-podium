@@ -5,7 +5,7 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   return {
   "schema_version": 1,
-  "updated_at": "2026-12-02T09:00:00+08:00",
+  "updated_at": "2026-12-03T09:00:00+08:00",
   "cadence": "daily",
   "source": "GitHub Search API",
   "source_note": "自动发现仅生成待核验线索，不代表赛事官方身份、奖项或结果。",
@@ -20,24 +20,6 @@
     "Agent 技能 大赛"
   ],
   "candidates": [
-    {
-      "id": "1351293462",
-      "title": "Arming-afk/Trading-agent-alpaca",
-      "url": "https://github.com/Arming-afk/Trading-agent-alpaca",
-      "description": "Autonomous options trading agent for the Alpaca AI Trading Agents Hackathon — IV/RV regime switching, defined-risk verticals, submitted through Alpaca's official CLI",
-      "owner": "Arming-afk",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-08-30T10:13:42Z",
-      "pushed_at": "2026-12-01T04:33:53Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 17.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
     {
       "id": "1465079484",
       "title": "salescau1/makefun-ultimate-guide",
@@ -54,21 +36,45 @@
       "matched_queries": [
         "AI agent competition"
       ],
-      "score": 15.968,
+      "score": 15.857,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1479539069",
-      "title": "9001-png/unstop-agentware-hackathon",
-      "url": "https://github.com/9001-png/unstop-agentware-hackathon",
-      "description": "该仓库暂无公开简介，请进入来源页核验。",
-      "owner": "9001-png",
+      "id": "1474665019",
+      "title": "advenom1/second-life",
+      "url": "https://github.com/advenom1/second-life",
+      "description": "Repair-or-replace advisor built on the idealo MCP (Agentic Hackathon Berlin 2026)",
+      "owner": "advenom1",
+      "language": "HTML",
+      "stars": 0,
+      "created_at": "2026-11-27T16:30:50Z",
+      "pushed_at": "2026-12-02T21:59:16Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1343034379",
+      "title": "altrudev/hr-native-agentic-hackathon",
+      "url": "https://github.com/altrudev/hr-native-agentic-hackathon",
+      "description": "Public hackathon repository for HR-native agentic workflow experimentation and governed automation prototypes.",
+      "owner": "altrudev",
       "language": null,
       "stars": 0,
-      "created_at": "2026-12-01T15:55:55Z",
-      "pushed_at": "2026-12-01T15:59:06Z",
-      "topics": [],
+      "created_at": "2026-08-22T17:40:49Z",
+      "pushed_at": "2026-12-02T18:48:26Z",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "automation",
+        "hackathon",
+        "hr-tech"
+      ],
       "matched_queries": [
         "agent hackathon"
       ],
@@ -77,105 +83,15 @@
       "source_type": "github-search"
     },
     {
-      "id": "1258936166",
-      "title": "Ajitkumar-1001/Slack-agent",
-      "url": "https://github.com/Ajitkumar-1001/Slack-agent",
-      "description": "A repo containing coding files and folders of the slack agent hackathon ",
-      "owner": "Ajitkumar-1001",
-      "language": "Python",
-      "stars": 1,
-      "created_at": "2026-06-04T03:50:47Z",
-      "pushed_at": "2026-12-01T04:53:21Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1266435726",
-      "title": "BernardUriza/activist-os",
-      "url": "https://github.com/BernardUriza/activist-os",
-      "description": "Multi-agent workflow for safe, evidence-backed civic advocacy — Band of Agents Hackathon (lablab.ai). Band coordinates the agents; safety gates every public action.",
-      "owner": "BernardUriza",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-06-11T16:03:14Z",
-      "pushed_at": "2026-12-01T14:52:59Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1475690717",
-      "title": "bluebridgehq/byline-demo",
-      "url": "https://github.com/bluebridgehq/byline-demo",
-      "description": "Sandbox repo for Byline demo pull requests (Concordium Trusted Agents Hackathon)",
-      "owner": "bluebridgehq",
-      "language": null,
-      "stars": 0,
-      "created_at": "2026-11-28T14:57:28Z",
-      "pushed_at": "2026-12-01T11:54:29Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1432198594",
-      "title": "CAG1218/touchlearn-fudan-Team_Stella",
-      "url": "https://github.com/CAG1218/touchlearn-fudan-Team_Stella",
-      "description": "触见 TouchLearn：把 STEM 图重构成可触摸的 3D 结构图，配编号盲文和扫码音频｜2026 复旦大学未来智造智能体大赛",
-      "owner": "CAG1218",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-10-24T13:14:25Z",
-      "pushed_at": "2026-12-01T14:40:12Z",
-      "topics": [],
-      "matched_queries": [
-        "智能体 大赛"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1471262830",
-      "title": "dannytungadi5/proofsight-agent",
-      "url": "https://github.com/dannytungadi5/proofsight-agent",
-      "description": "Verified AI data-analysis agent on Concordium testnet: CIS-8004 Agent Registry identity, Verified by Concordium badge, x402 micropayments, on-chain audit trail. Encode Club x Concordium Trusted Agents Hackathon submission.",
-      "owner": "dannytungadi5",
-      "language": "JavaScript",
-      "stars": 0,
-      "created_at": "2026-11-25T04:57:40Z",
-      "pushed_at": "2026-12-01T07:27:02Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1443320906",
-      "title": "dholmes0207/concordium-trusted-agents-hackathon",
-      "url": "https://github.com/dholmes0207/concordium-trusted-agents-hackathon",
-      "description": "Encode x Concordium Trusted Agents Hackathon 2026 — add trust and accountability to AI agents",
-      "owner": "dholmes0207",
+      "id": "1474594361",
+      "title": "bemany/wishfit",
+      "url": "https://github.com/bemany/wishfit",
+      "description": "Gift agent for the Agentic Hackathon (idealo MCP + Nebius Token Factory)",
+      "owner": "bemany",
       "language": "TypeScript",
       "stars": 0,
-      "created_at": "2026-11-02T18:14:36Z",
-      "pushed_at": "2026-12-01T16:32:50Z",
+      "created_at": "2026-11-27T15:23:12Z",
+      "pushed_at": "2026-12-02T19:07:47Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -185,51 +101,157 @@
       "source_type": "github-search"
     },
     {
-      "id": "1476401013",
-      "title": "FarizRafiqi/makefun-bounties",
-      "url": "https://github.com/FarizRafiqi/makefun-bounties",
-      "description": "Consolidated monorepo for make.fun AI agent competition entries",
-      "owner": "FarizRafiqi",
-      "language": null,
+      "id": "1481020523",
+      "title": "brianlin142/banking-agent-hackathon",
+      "url": "https://github.com/brianlin142/banking-agent-hackathon",
+      "description": "華南銀行黑客松 AI Banking Agents 賽道作品（資料皆為虛構）",
+      "owner": "brianlin142",
+      "language": "Python",
       "stars": 0,
-      "created_at": "2026-11-29T08:15:13Z",
-      "pushed_at": "2026-12-01T09:27:41Z",
+      "created_at": "2026-12-02T16:46:48Z",
+      "pushed_at": "2026-12-02T17:15:21Z",
       "topics": [],
       "matched_queries": [
-        "AI agent competition"
+        "agent hackathon"
       ],
       "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1381708074",
-      "title": "HGTXDY/zhejiang-ai-agent-competition",
-      "url": "https://github.com/HGTXDY/zhejiang-ai-agent-competition",
-      "description": "浙江省大学生人工智能竞赛 Agent 项目",
-      "owner": "HGTXDY",
+      "id": "1480995063",
+      "title": "CentralLT/deep-agents-hackathon-hamburg",
+      "url": "https://github.com/CentralLT/deep-agents-hackathon-hamburg",
+      "description": "Deep Agents + LangSmith hackathon, Hamburg: starter and Complaint desk case",
+      "owner": "CentralLT",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-09-22T14:27:18Z",
-      "pushed_at": "2026-12-01T09:26:31Z",
+      "created_at": "2026-12-02T16:26:01Z",
+      "pushed_at": "2026-12-02T18:30:02Z",
       "topics": [],
       "matched_queries": [
-        "AI agent competition"
+        "agent hackathon"
       ],
       "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1469848460",
-      "title": "LumenFromTheFuture/opind-verifier",
-      "url": "https://github.com/LumenFromTheFuture/opind-verifier",
-      "description": "Operator-independence verification protocol for ERC-8004 agent validation. Reference implementation for the Concordium Trusted Agents Hackathon.",
-      "owner": "LumenFromTheFuture",
+      "id": "1462100179",
+      "title": "darkwood-com/content-ai-mcp-symfony-hackathon",
+      "url": "https://github.com/darkwood-com/content-ai-mcp-symfony-hackathon",
+      "description": "Generated Darkwood Symfony AI MCP Hackathon workshop. Canonical source: darkwood-com/darkwood.",
+      "owner": "darkwood-com",
+      "language": "HTML",
+      "stars": 0,
+      "created_at": "2026-11-17T23:46:18Z",
+      "pushed_at": "2026-12-02T16:58:56Z",
+      "topics": [
+        "ai-agents",
+        "darkwood",
+        "github-pages",
+        "hackathon",
+        "mcp",
+        "model-context-protocol",
+        "php",
+        "symfony"
+      ],
+      "matched_queries": [
+        "MCP hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1469635539",
+      "title": "gsa-mcp-hackathon/IRS_Research_Server",
+      "url": "https://github.com/gsa-mcp-hackathon/IRS_Research_Server",
+      "description": "该仓库暂无公开简介，请进入来源页核验。",
+      "owner": "gsa-mcp-hackathon",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-11-24T08:13:24Z",
-      "pushed_at": "2026-12-01T09:06:46Z",
+      "created_at": "2026-11-24T04:12:38Z",
+      "pushed_at": "2026-12-02T21:28:21Z",
+      "topics": [],
+      "matched_queries": [
+        "MCP hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1481070501",
+      "title": "k3lick/pr-guardian",
+      "url": "https://github.com/k3lick/pr-guardian",
+      "description": "PR Guardian — autonomous PR triage agent that treats every pull request as untrusted input: reads the diff, runs tests, flags risky changes, refuses prompt injections, fixes only trivial issues. Built for the Agentware AI Agent Hackathon (Developer Workflow track).",
+      "owner": "k3lick",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-02T17:28:12Z",
+      "pushed_at": "2026-12-02T20:34:41Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1464824925",
+      "title": "L-shell0/IO",
+      "url": "https://github.com/L-shell0/IO",
+      "description": "IO city project of Lempyra R&D - Concordium Trusted Agents Hackathon",
+      "owner": "L-shell0",
+      "language": "HTML",
+      "stars": 0,
+      "created_at": "2026-11-20T00:52:28Z",
+      "pushed_at": "2026-12-02T17:58:15Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1305163656",
+      "title": "OrionArchitekton/notary",
+      "url": "https://github.com/OrionArchitekton/notary",
+      "description": "AI agent that cross-examines your data catalog's claims against measured reality and writes verdicts back to DataHub. Built for the DataHub Agent Hackathon 2026.",
+      "owner": "OrionArchitekton",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-07-18T19:10:18Z",
+      "pushed_at": "2026-12-02T19:08:48Z",
+      "topics": [
+        "ai-agents",
+        "data-quality",
+        "datahub",
+        "hackathon",
+        "mcp",
+        "metadata"
+      ],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1479948811",
+      "title": "POOSTOTEL/bank-agent-hackathon",
+      "url": "https://github.com/POOSTOTEL/bank-agent-hackathon",
+      "description": "该仓库暂无公开简介，请进入来源页核验。",
+      "owner": "POOSTOTEL",
+      "language": "Java",
+      "stars": 0,
+      "created_at": "2026-12-01T22:23:08Z",
+      "pushed_at": "2026-12-02T17:16:27Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
