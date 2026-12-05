@@ -5,7 +5,7 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   return {
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:00:00+08:00",
+  "updated_at": "2026-12-05T09:00:00+08:00",
   "cadence": "daily",
   "source": "GitHub Search API",
   "source_note": "自动发现仅生成待核验线索，不代表赛事官方身份、奖项或结果。",
@@ -20,24 +20,6 @@
     "Agent 技能 大赛"
   ],
   "candidates": [
-    {
-      "id": "1351293462",
-      "title": "Arming-afk/Trading-agent-alpaca",
-      "url": "https://github.com/Arming-afk/Trading-agent-alpaca",
-      "description": "Autonomous options trading agent for the Alpaca AI Trading Agents Hackathon — IV/RV regime switching, defined-risk verticals, submitted through Alpaca's official CLI",
-      "owner": "Arming-afk",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-08-30T10:13:42Z",
-      "pushed_at": "2026-12-03T16:27:13Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 17.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
     {
       "id": "1465079484",
       "title": "salescau1/makefun-ultimate-guide",
@@ -54,115 +36,25 @@
       "matched_queries": [
         "AI agent competition"
       ],
-      "score": 15.745,
+      "score": 15.634,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1481020523",
-      "title": "brianlin142/banking-agent-hackathon",
-      "url": "https://github.com/brianlin142/banking-agent-hackathon",
-      "description": "華南銀行黑客松 AI Banking Agents 賽道作品（資料皆為虛構）",
-      "owner": "brianlin142",
-      "language": "Python",
+      "id": "1483747647",
+      "title": "ardianreffa/decline-receipts-concordium",
+      "url": "https://github.com/ardianreffa/decline-receipts-concordium",
+      "description": "Accountable no's. A decline counts only if it's signed and backed by a verified human. Then it goes on the record. (Concordium Trusted Agents Hackathon)",
+      "owner": "ardianreffa",
+      "language": "TypeScript",
       "stars": 0,
-      "created_at": "2026-12-02T16:46:48Z",
-      "pushed_at": "2026-12-04T01:26:31Z",
+      "created_at": "2026-12-04T16:31:50Z",
+      "pushed_at": "2026-12-05T03:12:30Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
       "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1351339980",
-      "title": "JFKELLY89/alpha-council",
-      "url": "https://github.com/JFKELLY89/alpha-council",
-      "description": "Autonomous adversarial AI options trading agent built for the Alpaca AI Trading Agents Hackathon",
-      "owner": "JFKELLY89",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-08-30T11:29:01Z",
-      "pushed_at": "2026-12-04T00:01:22Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1355678393",
-      "title": "adwik1401/alpaca-ai-trading-agent",
-      "url": "https://github.com/adwik1401/alpaca-ai-trading-agent",
-      "description": "Autonomous AI options trading agent for the Alpaca AI Trading Agents Hackathon",
-      "owner": "adwik1401",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-09-03T07:53:55Z",
-      "pushed_at": "2026-12-03T15:24:21Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1349699908",
-      "title": "alvaarocl/iv-desk",
-      "url": "https://github.com/alvaarocl/iv-desk",
-      "description": "Autonomous options desk trading the volatility risk premium on Alpaca — AI Trading Agents Hackathon",
-      "owner": "alvaarocl",
-      "language": "Python",
-      "stars": 1,
-      "created_at": "2026-08-28T14:32:47Z",
-      "pushed_at": "2026-12-03T15:37:45Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1432198594",
-      "title": "CAG1218/touchlearn-fudan-Team_Stella",
-      "url": "https://github.com/CAG1218/touchlearn-fudan-Team_Stella",
-      "description": "触见 TouchLearn：把 STEM 图重构成可触摸的 3D 结构图，配编号盲文和扫码音频｜2026 复旦大学未来智造智能体大赛",
-      "owner": "CAG1218",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-10-24T13:14:25Z",
-      "pushed_at": "2026-12-03T13:03:55Z",
-      "topics": [],
-      "matched_queries": [
-        "智能体 大赛"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1480995063",
-      "title": "CentralLT/deep-agents-hackathon-hamburg",
-      "url": "https://github.com/CentralLT/deep-agents-hackathon-hamburg",
-      "description": "Deep Agents + LangSmith hackathon, Hamburg: starter and Complaint desk case",
-      "owner": "CentralLT",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-12-02T16:26:01Z",
-      "pushed_at": "2026-12-03T18:32:53Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     },
@@ -175,12 +67,48 @@
       "language": "TypeScript",
       "stars": 0,
       "created_at": "2026-11-02T18:14:36Z",
-      "pushed_at": "2026-12-03T12:45:11Z",
+      "pushed_at": "2026-12-05T08:05:02Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.19,
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1484455326",
+      "title": "GiorgiBeruashvili4/student-agent-hackathon",
+      "url": "https://github.com/GiorgiBeruashvili4/student-agent-hackathon",
+      "description": "该仓库暂无公开简介，请进入来源页核验。",
+      "owner": "GiorgiBeruashvili4",
+      "language": null,
+      "stars": 0,
+      "created_at": "2026-12-05T08:17:05Z",
+      "pushed_at": "2026-12-05T08:42:54Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1243406909",
+      "title": "KaelynWenHKU/GOOGLEHACKS",
+      "url": "https://github.com/KaelynWenHKU/GOOGLEHACKS",
+      "description": "The repository for google agent hackathon",
+      "owner": "KaelynWenHKU",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-05-19T10:06:39Z",
+      "pushed_at": "2026-12-05T02:10:18Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
       "status": "unverified",
       "source_type": "github-search"
     },
@@ -193,7 +121,7 @@
       "language": "TypeScript",
       "stars": 0,
       "created_at": "2026-11-21T09:54:23Z",
-      "pushed_at": "2026-12-03T14:44:20Z",
+      "pushed_at": "2026-12-05T07:20:33Z",
       "topics": [
         "ai-agent-security",
         "ai-agents",
@@ -203,20 +131,101 @@
       "matched_queries": [
         "agent hackathon"
       ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1484272258",
+      "title": "ndus/concordium-trusted-agent",
+      "url": "https://github.com/ndus/concordium-trusted-agent",
+      "description": "Ichika FDN — Trusted Agent: CIS-8004 on-chain agent identity + badge-gated x402 payments on Concordium testnet (Encode Trusted Agents Hackathon)",
+      "owner": "ndus",
+      "language": "TypeScript",
+      "stars": 0,
+      "created_at": "2026-12-05T03:51:09Z",
+      "pushed_at": "2026-12-05T04:00:50Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1477448739",
+      "title": "Xx1132/dallopay-concordium-agent",
+      "url": "https://github.com/Xx1132/dallopay-concordium-agent",
+      "description": "DalloPay Trusted Payment Agent for Concordium Trusted Agents Hackathon",
+      "owner": "Xx1132",
+      "language": "JavaScript",
+      "stars": 0,
+      "created_at": "2026-11-30T06:20:04Z",
+      "pushed_at": "2026-12-05T02:12:40Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1462100179",
+      "title": "darkwood-com/content-ai-mcp-symfony-hackathon",
+      "url": "https://github.com/darkwood-com/content-ai-mcp-symfony-hackathon",
+      "description": "Generated Darkwood Symfony AI MCP Hackathon workshop. Canonical source: darkwood-com/darkwood.",
+      "owner": "darkwood-com",
+      "language": "HTML",
+      "stars": 0,
+      "created_at": "2026-11-17T23:46:18Z",
+      "pushed_at": "2026-12-04T11:09:27Z",
+      "topics": [
+        "ai-agents",
+        "darkwood",
+        "github-pages",
+        "hackathon",
+        "mcp",
+        "model-context-protocol",
+        "php",
+        "symfony"
+      ],
+      "matched_queries": [
+        "MCP hackathon"
+      ],
       "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1479727926",
-      "title": "Okwudiri239/token-due-diligence-agent",
-      "url": "https://github.com/Okwudiri239/token-due-diligence-agent",
-      "description": "Token due-diligence agent - give it a ticker or Solana address, it checks live CoinGecko and Solana data and writes a risk memo. Built for the Superteam Earn Long Tail AI Agents hackathon.",
-      "owner": "Okwudiri239",
-      "language": "JavaScript",
+      "id": "1469589654",
+      "title": "gsa-mcp-hackathon/usa-web-analytics-mcp",
+      "url": "https://github.com/gsa-mcp-hackathon/usa-web-analytics-mcp",
+      "description": "Making U.S. Government Web Analytics Accessible to AI Agents",
+      "owner": "gsa-mcp-hackathon",
+      "language": "Python",
       "stars": 0,
-      "created_at": "2026-12-01T18:35:47Z",
-      "pushed_at": "2026-12-03T15:11:09Z",
+      "created_at": "2026-11-24T03:13:26Z",
+      "pushed_at": "2026-12-04T21:08:44Z",
+      "topics": [],
+      "matched_queries": [
+        "MCP hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1351339980",
+      "title": "JFKELLY89/alpha-council",
+      "url": "https://github.com/JFKELLY89/alpha-council",
+      "description": "Autonomous adversarial AI options trading agent built for the Alpaca AI Trading Agents Hackathon",
+      "owner": "JFKELLY89",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-08-30T11:29:01Z",
+      "pushed_at": "2026-12-04T22:50:21Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -226,15 +235,15 @@
       "source_type": "github-search"
     },
     {
-      "id": "1349918779",
-      "title": "Sebastian0890/onenode-options-agent",
-      "url": "https://github.com/Sebastian0890/onenode-options-agent",
-      "description": "Autonomous defined-risk options trading agent on Alpaca paper trading. Proposer / Risk Officer / Hard Gate. Built for the Alpaca AI Trading Agents Hackathon 2026.",
-      "owner": "Sebastian0890",
-      "language": "Python",
+      "id": "1484103510",
+      "title": "srilakshmihyd/agenticfin_hackathon",
+      "url": "https://github.com/srilakshmihyd/agenticfin_hackathon",
+      "description": "该仓库暂无公开简介，请进入来源页核验。",
+      "owner": "srilakshmihyd",
+      "language": null,
       "stars": 0,
-      "created_at": "2026-08-28T18:26:54Z",
-      "pushed_at": "2026-12-03T15:34:54Z",
+      "created_at": "2026-12-04T23:11:27Z",
+      "pushed_at": "2026-12-04T23:36:54Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
