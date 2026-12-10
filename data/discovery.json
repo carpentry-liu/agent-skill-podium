@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:00:00+08:00",
+  "updated_at": "2026-12-10T09:00:00+08:00",
   "cadence": "daily",
   "source": "GitHub Search API",
   "source_note": "自动发现仅生成待核验线索，不代表赛事官方身份、奖项或结果。",
@@ -16,24 +16,95 @@
   ],
   "candidates": [
     {
-      "id": "1393580618",
-      "title": "0x-pankaj/sendsure",
-      "url": "https://github.com/0x-pankaj/sendsure",
-      "description": "Payables agent for teams paying contractors in stablecoins: pays only payees who proved their own address, only for signed claims, only inside an Arc contract budget, and records each payment in Odoo or ERPNext. Tameion Agents Hackathon (Sep 27 – Oct 17, 2026); mainnet beta since Oct 17.",
-      "owner": "0x-pankaj",
-      "language": "TypeScript",
+      "id": "1351293462",
+      "title": "Arming-afk/Trading-agent-alpaca",
+      "url": "https://github.com/Arming-afk/Trading-agent-alpaca",
+      "description": "Autonomous options trading agent for the Alpaca AI Trading Agents Hackathon — IV/RV regime switching, defined-risk verticals, submitted through Alpaca's official CLI",
+      "owner": "Arming-afk",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-08-30T10:13:42Z",
+      "pushed_at": "2026-12-10T04:58:17Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 17.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1491216577",
+      "title": "516philip-arch/learning-coach",
+      "url": "https://github.com/516philip-arch/learning-coach",
+      "description": "LangChain Personal Agent Hackathon 2026 — 내가 쓴 보안 책으로 나를 가르치는 학습 코치 (Deep Agents)",
+      "owner": "516philip-arch",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-10T11:34:45Z",
+      "pushed_at": "2026-12-10T12:22:14Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1355678393",
+      "title": "adwik1401/alpaca-ai-trading-agent",
+      "url": "https://github.com/adwik1401/alpaca-ai-trading-agent",
+      "description": "Autonomous AI options trading agent for the Alpaca AI Trading Agents Hackathon",
+      "owner": "adwik1401",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-09-03T07:53:55Z",
+      "pushed_at": "2026-12-10T03:49:58Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1349699908",
+      "title": "alvaarocl/iv-desk",
+      "url": "https://github.com/alvaarocl/iv-desk",
+      "description": "Autonomous options desk trading the volatility risk premium on Alpaca — AI Trading Agents Hackathon",
+      "owner": "alvaarocl",
+      "language": "Python",
       "stars": 1,
-      "created_at": "2026-09-28T18:29:22Z",
-      "pushed_at": "2026-12-09T08:35:12Z",
+      "created_at": "2026-08-28T14:32:47Z",
+      "pushed_at": "2026-12-10T03:56:40Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1432951535",
+      "title": "Cassxbt/portorium",
+      "url": "https://github.com/Cassxbt/portorium",
+      "description": "Tariff classification that refuses without a living precedent. 3rd, Track 3, Open Agent Hackathon 2026.",
+      "owner": "Cassxbt",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-10-25T07:48:11Z",
+      "pushed_at": "2026-12-10T09:00:06Z",
       "topics": [
-        "accounts-payable",
-        "ai-agent",
-        "arc",
-        "beancount",
-        "circle",
-        "erpnext",
-        "mcp",
-        "odoo"
+        "ai-agents",
+        "customs",
+        "llm",
+        "nvidia",
+        "python",
+        "rag",
+        "trade-compliance"
       ],
       "matched_queries": [
         "agent hackathon"
@@ -43,51 +114,15 @@
       "source_type": "github-search"
     },
     {
-      "id": "1489622095",
-      "title": "0xr4j/zerobleed",
-      "url": "https://github.com/0xr4j/zerobleed",
-      "description": "ZeroBleed: a need-to-know context broker for agentic decisions. Team project (Suryansh Pratap Singh, Nikhil Kumar, Raj Jha) · Open Agent Hackathon 2026, Track 03. Original: CopyNinja07-07/zerobleed",
-      "owner": "0xr4j",
-      "language": "TypeScript",
-      "stars": 0,
-      "created_at": "2026-12-09T08:48:32Z",
-      "pushed_at": "2026-12-09T08:57:30Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1479771199",
-      "title": "bayusd/concordium-accountable-agent",
-      "url": "https://github.com/bayusd/concordium-accountable-agent",
-      "description": "Accountable Agent Gateway — verified-agent pay-per-request service with on-chain audit anchoring (Concordium testnet, Trusted Agents Hackathon)",
-      "owner": "bayusd",
-      "language": "JavaScript",
-      "stars": 0,
-      "created_at": "2026-12-01T19:15:48Z",
-      "pushed_at": "2026-12-09T05:44:25Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1489363581",
-      "title": "cyh5757/Personal-Agent",
-      "url": "https://github.com/cyh5757/Personal-Agent",
-      "description": "2026 LangChain Korea Personal Agent Hackathon",
-      "owner": "cyh5757",
+      "id": "1487275551",
+      "title": "ElynV/agent-strategie",
+      "url": "https://github.com/ElynV/agent-strategie",
+      "description": "Agent 5 – Stratégie, AI Agent Hackathon",
+      "owner": "ElynV",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-12-09T04:09:59Z",
-      "pushed_at": "2026-12-09T08:19:17Z",
+      "created_at": "2026-12-07T16:00:07Z",
+      "pushed_at": "2026-12-10T15:10:47Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -97,148 +132,117 @@
       "source_type": "github-search"
     },
     {
-      "id": "1489841408",
-      "title": "jso6999/deadline-keeper",
-      "url": "https://github.com/jso6999/deadline-keeper",
-      "description": "Deadline Keeper — LangChain Personal Agent Hackathon 2026 submission (2026 랭체인 퍼스널 에이전트 해커톤 출품작)",
-      "owner": "jso6999",
+      "id": "1484807708",
+      "title": "hctinno/notice-radar",
+      "url": "https://github.com/hctinno/notice-radar",
+      "description": "공고 레이더 — LangChain Deep Agents 개인 에이전트 (LangChain Personal Agent Hackathon 2026)",
+      "owner": "hctinno",
+      "language": "HTML",
+      "stars": 0,
+      "created_at": "2026-12-05T15:14:00Z",
+      "pushed_at": "2026-12-10T07:51:45Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1484847258",
+      "title": "interhelps/getts-billing-agent",
+      "url": "https://github.com/interhelps/getts-billing-agent",
+      "description": "GETTS Billing Agent: AI cashier for an online school on YooKassa MCP (hackathon, Track 1)",
+      "owner": "interhelps",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-12-09T12:09:24Z",
-      "pushed_at": "2026-12-09T12:12:57Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1465759240",
-      "title": "metafrogmeme-droid/claw-pay-concordium",
-      "url": "https://github.com/metafrogmeme-droid/claw-pay-concordium",
-      "description": "Claw Pay for Concordium — testnet-only agent payment guardrails for the Encode x Concordium Trusted Agents hackathon",
-      "owner": "metafrogmeme-droid",
-      "language": "TypeScript",
-      "stars": 0,
-      "created_at": "2026-11-20T18:16:33Z",
-      "pushed_at": "2026-12-09T10:47:51Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1488931243",
-      "title": "mokshupadhyay/carded",
-      "url": "https://github.com/mokshupadhyay/carded",
-      "description": "Carded: merchants verify an AI shopping agent's registry badge, owner mandate and order-bound Concordium ID proof. Concordium Trusted Agents Hackathon.",
-      "owner": "mokshupadhyay",
-      "language": "TypeScript",
-      "stars": 0,
-      "created_at": "2026-12-08T19:22:40Z",
-      "pushed_at": "2026-12-09T07:33:21Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1488203611",
-      "title": "novoodi/moimi-personal-agent",
-      "url": "https://github.com/novoodi/moimi-personal-agent",
-      "description": "Moimi Proactive Personal Agent — LangChain Deep Agents + 6-Gate Verification + Astryx Web Chat App (2026 LangChain Personal Agent Hackathon)",
-      "owner": "novoodi",
-      "language": "Kotlin",
-      "stars": 0,
-      "created_at": "2026-12-08T08:59:53Z",
-      "pushed_at": "2026-12-09T07:00:43Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1488720471",
-      "title": "petermunachi/grotinz-hackathon",
-      "url": "https://github.com/petermunachi/grotinz-hackathon",
-      "description": "Grotinz — Concordium Trusted Agents hackathon: identity-gated P2P prediction markets",
-      "owner": "petermunachi",
-      "language": "TypeScript",
-      "stars": 0,
-      "created_at": "2026-12-08T16:18:32Z",
-      "pushed_at": "2026-12-09T12:35:53Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1487371316",
-      "title": "piko9388/purchase-timing-agent",
-      "url": "https://github.com/piko9388/purchase-timing-agent",
-      "description": "Purchase-timing assistant: LangChain Deep Agents hackathon entry (synthetic data, offline-reproducible)",
-      "owner": "piko9388",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-12-07T17:18:43Z",
-      "pushed_at": "2026-12-09T10:08:38Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1363685591",
-      "title": "kestarsheng/code-review-agent",
-      "url": "https://github.com/kestarsheng/code-review-agent",
-      "description": "AI Code Review Agent - MCP hackathon 2026 submission. Code quality review as a service.",
-      "owner": "kestarsheng",
-      "language": "Python",
-      "stars": 2,
-      "created_at": "2026-09-10T07:34:45Z",
-      "pushed_at": "2026-12-07T13:01:42Z",
+      "created_at": "2026-12-05T15:55:42Z",
+      "pushed_at": "2026-12-10T10:19:11Z",
       "topics": [],
       "matched_queries": [
         "MCP hackathon"
       ],
-      "score": 15.255,
+      "score": 15.301,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1465079484",
-      "title": "salescau1/makefun-ultimate-guide",
-      "url": "https://github.com/salescau1/makefun-ultimate-guide",
-      "description": "Official Getting Started Guide & Tutorial for make.fun - AI Agent Competitions and USDC Bounties",
-      "owner": "salescau1",
-      "language": null,
-      "stars": 0,
-      "created_at": "2026-11-20T06:42:24Z",
-      "pushed_at": "2026-11-20T18:59:39Z",
+      "id": "1438023822",
+      "title": "KrakowiakK/cadenza",
+      "url": "https://github.com/KrakowiakK/cadenza",
+      "description": "Your website, shaped by talking to it — a Symfony AI agent edits a live Symfony site through MCP, as sketches you approve. Symfony AI & MCP Hackathon 2026.",
+      "owner": "KrakowiakK",
+      "language": "PHP",
+      "stars": 1,
+      "created_at": "2026-10-29T06:14:39Z",
+      "pushed_at": "2026-12-10T05:58:07Z",
       "topics": [
-        "makefun"
+        "ai-agent",
+        "hackathon",
+        "mcp",
+        "php",
+        "symfony",
+        "symfony-ai"
       ],
       "matched_queries": [
-        "AI agent competition"
+        "MCP hackathon"
       ],
-      "score": 15.19,
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1491065296",
+      "title": "samyukthasenthilkumar0722-code/MCP-Hackathon",
+      "url": "https://github.com/samyukthasenthilkumar0722-code/MCP-Hackathon",
+      "description": "该仓库暂无公开简介，请进入来源页核验。",
+      "owner": "samyukthasenthilkumar0722-code",
+      "language": null,
+      "stars": 0,
+      "created_at": "2026-12-10T09:14:08Z",
+      "pushed_at": "2026-12-10T09:14:10Z",
+      "topics": [],
+      "matched_queries": [
+        "MCP hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1349918779",
+      "title": "Sebastian0890/onenode-options-agent",
+      "url": "https://github.com/Sebastian0890/onenode-options-agent",
+      "description": "Autonomous defined-risk options trading agent on Alpaca paper trading. Proposer / Risk Officer / Hard Gate. Built for the Alpaca AI Trading Agents Hackathon 2026.",
+      "owner": "Sebastian0890",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-08-28T18:26:54Z",
+      "pushed_at": "2026-12-10T03:54:29Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1489348908",
+      "title": "sfc-gh-prasingh/governed-agent-hackathon",
+      "url": "https://github.com/sfc-gh-prasingh/governed-agent-hackathon",
+      "description": "Governed agent hackathon starter assets (Zus Health x Snowflake)",
+      "owner": "sfc-gh-prasingh",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-09T03:50:47Z",
+      "pushed_at": "2026-12-10T14:39:56Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
       "status": "unverified",
       "source_type": "github-search"
     }
