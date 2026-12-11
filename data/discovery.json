@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T09:00:00+08:00",
+  "updated_at": "2026-12-12T09:00:00+08:00",
   "cadence": "daily",
   "source": "GitHub Search API",
   "source_note": "自动发现仅生成待核验线索，不代表赛事官方身份、奖项或结果。",
@@ -24,30 +24,12 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-08-30T10:13:42Z",
-      "pushed_at": "2026-12-10T04:58:17Z",
+      "pushed_at": "2026-12-11T07:01:48Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 17.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1491216577",
-      "title": "516philip-arch/learning-coach",
-      "url": "https://github.com/516philip-arch/learning-coach",
-      "description": "LangChain Personal Agent Hackathon 2026 — 내가 쓴 보안 책으로 나를 가르치는 학습 코치 (Deep Agents)",
-      "owner": "516philip-arch",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-12-10T11:34:45Z",
-      "pushed_at": "2026-12-10T12:22:14Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
+      "score": 17.19,
       "status": "unverified",
       "source_type": "github-search"
     },
@@ -60,12 +42,12 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-09-03T07:53:55Z",
-      "pushed_at": "2026-12-10T03:49:58Z",
+      "pushed_at": "2026-12-11T06:17:16Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.301,
+      "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     },
@@ -78,74 +60,174 @@
       "language": "Python",
       "stars": 1,
       "created_at": "2026-08-28T14:32:47Z",
-      "pushed_at": "2026-12-10T03:56:40Z",
+      "pushed_at": "2026-12-11T06:24:43Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.301,
+      "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1432951535",
-      "title": "Cassxbt/portorium",
-      "url": "https://github.com/Cassxbt/portorium",
-      "description": "Tariff classification that refuses without a living precedent. 3rd, Track 3, Open Agent Hackathon 2026.",
-      "owner": "Cassxbt",
+      "id": "1492890986",
+      "title": "devDevyne/housing-agent",
+      "url": "https://github.com/devDevyne/housing-agent",
+      "description": "LH 행복주택 청년 공고 사전 검토 및 모의 접수 퍼스널 에이전트 (2026 LangChain Personal Agent Hackathon)",
+      "owner": "devDevyne",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-10-25T07:48:11Z",
-      "pushed_at": "2026-12-10T09:00:06Z",
+      "created_at": "2026-12-11T16:09:46Z",
+      "pushed_at": "2026-12-11T16:09:52Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1492175185",
+      "title": "DongJinNam/silent-first-pr-ci-guardian",
+      "url": "https://github.com/DongJinNam/silent-first-pr-ci-guardian",
+      "description": "Silent-First PR & CI Guardian — 2026 LangChain Personal Agent Hackathon",
+      "owner": "DongJinNam",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-11T04:17:18Z",
+      "pushed_at": "2026-12-11T08:01:35Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1492609160",
+      "title": "hadangs516/magamjigi",
+      "url": "https://github.com/hadangs516/magamjigi",
+      "description": "마감지기 — 마감과 제출을 지키는 Deep Agents 퍼스널 에이전트 (2026 LangChain Personal Agent Hackathon)",
+      "owner": "hadangs516",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-11T12:03:31Z",
+      "pushed_at": "2026-12-11T15:00:00Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1492541708",
+      "title": "ROHITH-A-LUF/InvoiceFlow-AI",
+      "url": "https://github.com/ROHITH-A-LUF/InvoiceFlow-AI",
+      "description": "Autonomous AI-powered invoice processing system built for the Vlinder AI Agent Hackathon",
+      "owner": "ROHITH-A-LUF",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-11T10:54:56Z",
+      "pushed_at": "2026-12-11T11:05:10Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1243666838",
+      "title": "rudra496/cityguardai",
+      "url": "https://github.com/rudra496/cityguardai",
+      "description": "CityGuard AI — Autonomous Urban Risk & Incident Response Agent | Google Cloud Rapid Agent Hackathon (Elastic Track)",
+      "owner": "rudra496",
+      "language": "TypeScript",
+      "stars": 1,
+      "created_at": "2026-05-19T14:50:08Z",
+      "pushed_at": "2026-12-11T15:13:53Z",
       "topics": [
-        "ai-agents",
-        "customs",
-        "llm",
-        "nvidia",
-        "python",
-        "rag",
-        "trade-compliance"
+        "ai-agent",
+        "elastic",
+        "google-cloud",
+        "hackathon",
+        "incident-response",
+        "nextjs",
+        "smart-city",
+        "typescript"
       ],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.301,
+      "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1487275551",
-      "title": "ElynV/agent-strategie",
-      "url": "https://github.com/ElynV/agent-strategie",
-      "description": "Agent 5 – Stratégie, AI Agent Hackathon",
-      "owner": "ElynV",
+      "id": "1349918779",
+      "title": "Sebastian0890/onenode-options-agent",
+      "url": "https://github.com/Sebastian0890/onenode-options-agent",
+      "description": "Autonomous defined-risk options trading agent on Alpaca paper trading. Proposer / Risk Officer / Hard Gate. Built for the Alpaca AI Trading Agents Hackathon 2026.",
+      "owner": "Sebastian0890",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-12-07T16:00:07Z",
-      "pushed_at": "2026-12-10T15:10:47Z",
+      "created_at": "2026-08-28T18:26:54Z",
+      "pushed_at": "2026-12-11T06:22:37Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.301,
+      "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1484807708",
-      "title": "hctinno/notice-radar",
-      "url": "https://github.com/hctinno/notice-radar",
-      "description": "공고 레이더 — LangChain Deep Agents 개인 에이전트 (LangChain Personal Agent Hackathon 2026)",
-      "owner": "hctinno",
-      "language": "HTML",
+      "id": "1492128899",
+      "title": "seuclkzsd/danji",
+      "url": "https://github.com/seuclkzsd/danji",
+      "description": "旦迹：复旦校史时空漫游智能体。每句回答标注出处、与场景年代一致、不同记载并列说明（复旦大学“未来智造智能体大赛”决赛作品）",
+      "owner": "seuclkzsd",
+      "language": null,
       "stars": 0,
-      "created_at": "2026-12-05T15:14:00Z",
-      "pushed_at": "2026-12-10T07:51:45Z",
+      "created_at": "2026-12-11T03:20:18Z",
+      "pushed_at": "2026-12-11T03:20:26Z",
       "topics": [],
+      "matched_queries": [
+        "智能体 大赛"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1339272841",
+      "title": "studioso-tech/curricushift-ai",
+      "url": "https://github.com/studioso-tech/curricushift-ai",
+      "description": "Wayfinder — a curriculum that rewrites itself from evidence the learner has not yet put into words. Gemini 3.7 Flash · Gemma 4 grading · Veo 3.1 · ADK on Cloud Run + Firestore. Google All Things Agentic Hackathon (Collaborative Partner track)",
+      "owner": "studioso-tech",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-08-19T07:56:04Z",
+      "pushed_at": "2026-12-11T12:21:50Z",
+      "topics": [
+        "agentic-ai",
+        "cloud-run",
+        "education",
+        "firestore",
+        "gemini",
+        "gemma",
+        "google-adk",
+        "google-cloud"
+      ],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.301,
+      "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     },
@@ -163,86 +245,7 @@
       "matched_queries": [
         "MCP hackathon"
       ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1438023822",
-      "title": "KrakowiakK/cadenza",
-      "url": "https://github.com/KrakowiakK/cadenza",
-      "description": "Your website, shaped by talking to it — a Symfony AI agent edits a live Symfony site through MCP, as sketches you approve. Symfony AI & MCP Hackathon 2026.",
-      "owner": "KrakowiakK",
-      "language": "PHP",
-      "stars": 1,
-      "created_at": "2026-10-29T06:14:39Z",
-      "pushed_at": "2026-12-10T05:58:07Z",
-      "topics": [
-        "ai-agent",
-        "hackathon",
-        "mcp",
-        "php",
-        "symfony",
-        "symfony-ai"
-      ],
-      "matched_queries": [
-        "MCP hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1491065296",
-      "title": "samyukthasenthilkumar0722-code/MCP-Hackathon",
-      "url": "https://github.com/samyukthasenthilkumar0722-code/MCP-Hackathon",
-      "description": "该仓库暂无公开简介，请进入来源页核验。",
-      "owner": "samyukthasenthilkumar0722-code",
-      "language": null,
-      "stars": 0,
-      "created_at": "2026-12-10T09:14:08Z",
-      "pushed_at": "2026-12-10T09:14:10Z",
-      "topics": [],
-      "matched_queries": [
-        "MCP hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1349918779",
-      "title": "Sebastian0890/onenode-options-agent",
-      "url": "https://github.com/Sebastian0890/onenode-options-agent",
-      "description": "Autonomous defined-risk options trading agent on Alpaca paper trading. Proposer / Risk Officer / Hard Gate. Built for the Alpaca AI Trading Agents Hackathon 2026.",
-      "owner": "Sebastian0890",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-08-28T18:26:54Z",
-      "pushed_at": "2026-12-10T03:54:29Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1489348908",
-      "title": "sfc-gh-prasingh/governed-agent-hackathon",
-      "url": "https://github.com/sfc-gh-prasingh/governed-agent-hackathon",
-      "description": "Governed agent hackathon starter assets (Zus Health x Snowflake)",
-      "owner": "sfc-gh-prasingh",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-12-09T03:50:47Z",
-      "pushed_at": "2026-12-10T14:39:56Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
+      "score": 15.079,
       "status": "unverified",
       "source_type": "github-search"
     }
