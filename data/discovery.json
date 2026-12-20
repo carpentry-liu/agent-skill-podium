@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T09:00:00+08:00",
+  "updated_at": "2026-12-20T09:00:00+08:00",
   "cadence": "daily",
   "source": "GitHub Search API",
   "source_note": "自动发现仅生成待核验线索，不代表赛事官方身份、奖项或结果。",
@@ -16,33 +16,33 @@
   ],
   "candidates": [
     {
-      "id": "1351293462",
-      "title": "Arming-afk/Trading-agent-alpaca",
-      "url": "https://github.com/Arming-afk/Trading-agent-alpaca",
-      "description": "Autonomous options trading agent for the Alpaca AI Trading Agents Hackathon — IV/RV regime switching, defined-risk verticals, submitted through Alpaca's official CLI",
-      "owner": "Arming-afk",
-      "language": "Python",
+      "id": "1501496298",
+      "title": "mithulpranav24012008/learning-panda-teachers-helper",
+      "url": "https://github.com/mithulpranav24012008/learning-panda-teachers-helper",
+      "description": "Panda Teacher Companion: AI teaching kits for CBSE Class 10 & 12 in English and Hindi, grounded in NCERT. Team Render Nest, unofficial LearningPanda AI Agents Hackathon 2026 entry.",
+      "owner": "mithulpranav24012008",
+      "language": "TypeScript",
       "stars": 0,
-      "created_at": "2026-08-30T10:13:42Z",
-      "pushed_at": "2026-12-18T22:46:03Z",
+      "created_at": "2026-12-18T03:23:56Z",
+      "pushed_at": "2026-12-20T06:13:27Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 17.19,
+      "score": 17.301,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1492890986",
-      "title": "devDevyne/housing-agent",
-      "url": "https://github.com/devDevyne/housing-agent",
-      "description": "LH 행복주택 청년 공고 사전 검토 및 모의 접수 퍼스널 에이전트 (2026 LangChain Personal Agent Hackathon)",
-      "owner": "devDevyne",
+      "id": "1503997298",
+      "title": "baebae-creator/talkbridge-personal-agent",
+      "url": "https://github.com/baebae-creator/talkbridge-personal-agent",
+      "description": "TalkBridge Personal Agent — 대표 승인형 Deep Agents 대화 클로징 비서 (2026 LangChain Personal Agent Hackathon)",
+      "owner": "baebae-creator",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-12-11T16:09:46Z",
-      "pushed_at": "2026-12-19T05:55:57Z",
+      "created_at": "2026-12-20T05:04:57Z",
+      "pushed_at": "2026-12-20T05:53:21Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -52,15 +52,33 @@
       "source_type": "github-search"
     },
     {
-      "id": "1351339980",
-      "title": "JFKELLY89/alpha-council",
-      "url": "https://github.com/JFKELLY89/alpha-council",
-      "description": "Autonomous adversarial AI options trading agent built for the Alpaca AI Trading Agents Hackathon",
-      "owner": "JFKELLY89",
+      "id": "1502277345",
+      "title": "jyk3716/NextMove",
+      "url": "https://github.com/jyk3716/NextMove",
+      "description": "모집 공고와 개인 조건을 대조해 지원 여부와 준비할 일을 제안하고, 승인한 마감 일정을 관리하는 로컬 AI 에이전트 · 2026 LangChain Personal Agent Hackathon",
+      "owner": "jyk3716",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-08-30T11:29:01Z",
-      "pushed_at": "2026-12-19T02:22:08Z",
+      "created_at": "2026-12-18T16:21:27Z",
+      "pushed_at": "2026-12-20T06:12:00Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1503950955",
+      "title": "kangbeenpark/jarip-connect",
+      "url": "https://github.com/kangbeenpark/jarip-connect",
+      "description": "자립 연결 비서: 자립지원전담요원을 위한 Deep Agents 공고 연결 에이전트 (2026 LangChain Personal Agent Hackathon)",
+      "owner": "kangbeenpark",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-20T03:49:47Z",
+      "pushed_at": "2026-12-20T03:50:13Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -78,7 +96,7 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-12-15T01:33:33Z",
-      "pushed_at": "2026-12-19T05:58:12Z",
+      "pushed_at": "2026-12-20T04:05:02Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -96,7 +114,7 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-12-12T05:37:52Z",
-      "pushed_at": "2026-12-19T01:05:40Z",
+      "pushed_at": "2026-12-20T01:07:41Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -106,15 +124,35 @@
       "source_type": "github-search"
     },
     {
-      "id": "1355678393",
-      "title": "adwik1401/alpaca-ai-trading-agent",
-      "url": "https://github.com/adwik1401/alpaca-ai-trading-agent",
-      "description": "Autonomous AI options trading agent for the Alpaca AI Trading Agents Hackathon",
-      "owner": "adwik1401",
+      "id": "1500016875",
+      "title": "wewinjps/salpim-personal-agent",
+      "url": "https://github.com/wewinjps/salpim-personal-agent",
+      "description": "살핌 (Salpim) — 2026 LangChain Personal Agent Hackathon entry (commit 5b7d2c7). A change-first personal agent on LangChain Deep Agents: deterministic gates decide, the model only reads and proposes. | 유사한 맞춤형 AI 에이전트 앱 개발 가능 — 비용·일정 별도 상담: wewinjps@gmail.com",
+      "owner": "wewinjps",
+      "language": "HTML",
+      "stars": 0,
+      "created_at": "2026-12-17T01:39:27Z",
+      "pushed_at": "2026-12-20T03:38:58Z",
+      "topics": [
+        "langchain"
+      ],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1495811382",
+      "title": "2026-LangChain-Personal-Agent-Hackathon/rebook-guard",
+      "url": "https://github.com/2026-LangChain-Personal-Agent-Hackathon/rebook-guard",
+      "description": "RebookGuard — LangChain Deep Agents based Personal AI Agent for Hotel & Flight Free-Cancellation Rebooking (2026 LangChain Personal Agent Hackathon)",
+      "owner": "2026-LangChain-Personal-Agent-Hackathon",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-09-03T07:53:55Z",
-      "pushed_at": "2026-12-18T21:28:32Z",
+      "created_at": "2026-12-14T04:25:29Z",
+      "pushed_at": "2026-12-19T17:04:26Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -124,34 +162,25 @@
       "source_type": "github-search"
     },
     {
-      "id": "1349699908",
-      "title": "alvaarocl/iv-desk",
-      "url": "https://github.com/alvaarocl/iv-desk",
-      "description": "Autonomous options desk trading the volatility risk premium on Alpaca — AI Trading Agents Hackathon",
-      "owner": "alvaarocl",
-      "language": "Python",
-      "stars": 1,
-      "created_at": "2026-08-28T14:32:47Z",
-      "pushed_at": "2026-12-18T21:49:59Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1335285631",
-      "title": "Kakar13/re-agent-bio-hackathon",
-      "url": "https://github.com/Kakar13/re-agent-bio-hackathon",
-      "description": "re:AGENT hackathon — scientific agents, datasets, and biological design",
-      "owner": "Kakar13",
+      "id": "1500745215",
+      "title": "kaipachaturyareddy7275-code/Agentra_Hackathon",
+      "url": "https://github.com/kaipachaturyareddy7275-code/Agentra_Hackathon",
+      "description": "AGENTRA is a multi-agent AI orchestration system that coordinates Researcher, Developer, Reviewer, and Tester agents through a structured workflow with validation, retries, and error handling.",
+      "owner": "kaipachaturyareddy7275-code",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-08-15T17:35:48Z",
-      "pushed_at": "2026-12-18T20:37:04Z",
-      "topics": [],
+      "created_at": "2026-12-17T13:58:49Z",
+      "pushed_at": "2026-12-19T14:58:46Z",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "generative-ai",
+        "groq",
+        "hackathon-project",
+        "llm",
+        "multi-agent-ai",
+        "python"
+      ],
       "matched_queries": [
         "agent hackathon"
       ],
@@ -168,25 +197,7 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-12-14T20:14:25Z",
-      "pushed_at": "2026-12-18T21:39:40Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1349918779",
-      "title": "Sebastian0890/onenode-options-agent",
-      "url": "https://github.com/Sebastian0890/onenode-options-agent",
-      "description": "Autonomous defined-risk options trading agent on Alpaca paper trading. Proposer / Risk Officer / Hard Gate. Built for the Alpaca AI Trading Agents Hackathon 2026.",
-      "owner": "Sebastian0890",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-08-28T18:26:54Z",
-      "pushed_at": "2026-12-18T21:44:17Z",
+      "pushed_at": "2026-12-19T20:31:36Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -209,7 +220,7 @@
       "matched_queries": [
         "AI agent competition"
       ],
-      "score": 14.968,
+      "score": 14.857,
       "status": "unverified",
       "source_type": "github-search"
     },
@@ -236,7 +247,7 @@
       "matched_queries": [
         "MCP hackathon"
       ],
-      "score": 14.745,
+      "score": 14.634,
       "status": "unverified",
       "source_type": "github-search"
     }
