@@ -5,7 +5,7 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   return {
   "schema_version": 1,
-  "updated_at": "2026-12-20T09:00:00+08:00",
+  "updated_at": "2026-12-21T09:00:00+08:00",
   "cadence": "daily",
   "source": "GitHub Search API",
   "source_note": "自动发现仅生成待核验线索，不代表赛事官方身份、奖项或结果。",
@@ -29,122 +29,12 @@
       "language": "TypeScript",
       "stars": 0,
       "created_at": "2026-12-18T03:23:56Z",
-      "pushed_at": "2026-12-20T06:13:27Z",
+      "pushed_at": "2026-12-21T05:05:25Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
       "score": 17.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1503997298",
-      "title": "baebae-creator/talkbridge-personal-agent",
-      "url": "https://github.com/baebae-creator/talkbridge-personal-agent",
-      "description": "TalkBridge Personal Agent — 대표 승인형 Deep Agents 대화 클로징 비서 (2026 LangChain Personal Agent Hackathon)",
-      "owner": "baebae-creator",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-12-20T05:04:57Z",
-      "pushed_at": "2026-12-20T05:53:21Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1502277345",
-      "title": "jyk3716/NextMove",
-      "url": "https://github.com/jyk3716/NextMove",
-      "description": "모집 공고와 개인 조건을 대조해 지원 여부와 준비할 일을 제안하고, 승인한 마감 일정을 관리하는 로컬 AI 에이전트 · 2026 LangChain Personal Agent Hackathon",
-      "owner": "jyk3716",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-12-18T16:21:27Z",
-      "pushed_at": "2026-12-20T06:12:00Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1503950955",
-      "title": "kangbeenpark/jarip-connect",
-      "url": "https://github.com/kangbeenpark/jarip-connect",
-      "description": "자립 연결 비서: 자립지원전담요원을 위한 Deep Agents 공고 연결 에이전트 (2026 LangChain Personal Agent Hackathon)",
-      "owner": "kangbeenpark",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-12-20T03:49:47Z",
-      "pushed_at": "2026-12-20T03:50:13Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1497118915",
-      "title": "langchain-hackathon-team/career-pipeline-agent",
-      "url": "https://github.com/langchain-hackathon-team/career-pipeline-agent",
-      "description": "2026 LangChain Personal Agent Hackathon · Deep Agents 기반 취준 파이프라인 비서",
-      "owner": "langchain-hackathon-team",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-12-15T01:33:33Z",
-      "pushed_at": "2026-12-20T04:05:02Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1493545273",
-      "title": "rapperism/deadline-keeper",
-      "url": "https://github.com/rapperism/deadline-keeper",
-      "description": "마감지기 — 공고 중복·마감·자격 자동 필터링 + Deep Agents 근거 기반 초안·캘린더 제안 (2026 LangChain Personal Agent Hackathon)",
-      "owner": "rapperism",
-      "language": "Python",
-      "stars": 0,
-      "created_at": "2026-12-12T05:37:52Z",
-      "pushed_at": "2026-12-20T01:07:41Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1500016875",
-      "title": "wewinjps/salpim-personal-agent",
-      "url": "https://github.com/wewinjps/salpim-personal-agent",
-      "description": "살핌 (Salpim) — 2026 LangChain Personal Agent Hackathon entry (commit 5b7d2c7). A change-first personal agent on LangChain Deep Agents: deterministic gates decide, the model only reads and proposes. | 유사한 맞춤형 AI 에이전트 앱 개발 가능 — 비용·일정 별도 상담: wewinjps@gmail.com",
-      "owner": "wewinjps",
-      "language": "HTML",
-      "stars": 0,
-      "created_at": "2026-12-17T01:39:27Z",
-      "pushed_at": "2026-12-20T03:38:58Z",
-      "topics": [
-        "langchain"
-      ],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.301,
       "status": "unverified",
       "source_type": "github-search"
     },
@@ -157,57 +47,165 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-12-14T04:25:29Z",
-      "pushed_at": "2026-12-19T17:04:26Z",
+      "pushed_at": "2026-12-21T06:50:04Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.19,
+      "score": 15.301,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1500745215",
-      "title": "kaipachaturyareddy7275-code/Agentra_Hackathon",
-      "url": "https://github.com/kaipachaturyareddy7275-code/Agentra_Hackathon",
-      "description": "AGENTRA is a multi-agent AI orchestration system that coordinates Researcher, Developer, Reviewer, and Tester agents through a structured workflow with validation, retries, and error handling.",
-      "owner": "kaipachaturyareddy7275-code",
+      "id": "1505179775",
+      "title": "48harry/quant-helper",
+      "url": "https://github.com/48harry/quant-helper",
+      "description": "퀀트헬퍼: a LangChain Deep Agents post-market review agent for a personal ETF trading bot (LangChain KR x AIFactory personal agent hackathon)",
+      "owner": "48harry",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-12-17T13:58:49Z",
-      "pushed_at": "2026-12-19T14:58:46Z",
+      "created_at": "2026-12-21T05:27:37Z",
+      "pushed_at": "2026-12-21T07:03:37Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1489363581",
+      "title": "cyh5757/Personal-Agent",
+      "url": "https://github.com/cyh5757/Personal-Agent",
+      "description": "2026 LangChain Korea Personal Agent Hackathon",
+      "owner": "cyh5757",
+      "language": "HTML",
+      "stars": 0,
+      "created_at": "2026-12-09T04:09:59Z",
+      "pushed_at": "2026-12-21T05:43:08Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1504443198",
+      "title": "jaeho222/LangChain-Personal-Agent-Hackathon-2026",
+      "url": "https://github.com/jaeho222/LangChain-Personal-Agent-Hackathon-2026",
+      "description": "该仓库暂无公开简介，请进入来源页核验。",
+      "owner": "jaeho222",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-20T14:13:13Z",
+      "pushed_at": "2026-12-21T05:29:08Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1351339980",
+      "title": "JFKELLY89/alpha-council",
+      "url": "https://github.com/JFKELLY89/alpha-council",
+      "description": "Autonomous adversarial AI options trading agent built for the Alpaca AI Trading Agents Hackathon",
+      "owner": "JFKELLY89",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-08-30T11:29:01Z",
+      "pushed_at": "2026-12-21T06:44:41Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1497113437",
+      "title": "jintaehyeon97/soc-agent",
+      "url": "https://github.com/jintaehyeon97/soc-agent",
+      "description": "보안관제 요원을 위한 개인 AI 에이전트 (LangChain Deep Agents) · 2026 LangChain Personal Agent Hackathon",
+      "owner": "jintaehyeon97",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-15T01:26:00Z",
+      "pushed_at": "2026-12-21T02:13:58Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1243406909",
+      "title": "KaelynWenHKU/GOOGLEHACKS",
+      "url": "https://github.com/KaelynWenHKU/GOOGLEHACKS",
+      "description": "The repository for google agent hackathon",
+      "owner": "KaelynWenHKU",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-05-19T10:06:39Z",
+      "pushed_at": "2026-12-21T01:15:45Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1492117481",
+      "title": "lsszz2100/nunchi-agent",
+      "url": "https://github.com/lsszz2100/nunchi-agent",
+      "description": "눈치(Nunchi) — Deep Agents 기반 지원사업·공모전 자격 판정 비서 · 2026 LangChain Personal Agent Hackathon",
+      "owner": "lsszz2100",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-11T03:05:38Z",
+      "pushed_at": "2026-12-21T02:11:09Z",
       "topics": [
-        "agent-orchestration",
-        "ai-agents",
-        "generative-ai",
-        "groq",
-        "hackathon-project",
+        "ai-agent",
+        "automation",
+        "deep-agents",
+        "hackathon",
+        "korean",
+        "langchain",
         "llm",
-        "multi-agent-ai",
         "python"
       ],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.19,
+      "score": 15.301,
       "status": "unverified",
       "source_type": "github-search"
     },
     {
-      "id": "1496857425",
-      "title": "nidhijain1706/Cosmicraft-AI-Agents-Hackathon-2026",
-      "url": "https://github.com/nidhijain1706/Cosmicraft-AI-Agents-Hackathon-2026",
-      "description": "该仓库暂无公开简介，请进入来源页核验。",
-      "owner": "nidhijain1706",
-      "language": "Python",
+      "id": "1505087802",
+      "title": "yamal21m/langchain-personal-agent-2026",
+      "url": "https://github.com/yamal21m/langchain-personal-agent-2026",
+      "description": "《하루지기》 — 지켜보다가, 필요할 때만 움직이는 퍼스널 비서 에이전트 (2026 LangChain Personal Agent Hackathon 출품작)",
+      "owner": "yamal21m",
+      "language": "HTML",
       "stars": 0,
-      "created_at": "2026-12-14T20:14:25Z",
-      "pushed_at": "2026-12-19T20:31:36Z",
+      "created_at": "2026-12-21T03:24:27Z",
+      "pushed_at": "2026-12-21T03:27:57Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
       ],
-      "score": 15.19,
+      "score": 15.301,
       "status": "unverified",
       "source_type": "github-search"
     },
@@ -225,7 +223,7 @@
       "matched_queries": [
         "AI agent competition"
       ],
-      "score": 14.857,
+      "score": 14.745,
       "status": "unverified",
       "source_type": "github-search"
     },
@@ -252,7 +250,7 @@
       "matched_queries": [
         "MCP hackathon"
       ],
-      "score": 14.634,
+      "score": 14.523,
       "status": "unverified",
       "source_type": "github-search"
     }
