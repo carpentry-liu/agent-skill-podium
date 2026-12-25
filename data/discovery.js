@@ -5,7 +5,7 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   return {
   "schema_version": 1,
-  "updated_at": "2026-12-24T09:00:00+08:00",
+  "updated_at": "2026-12-25T09:00:00+08:00",
   "cadence": "daily",
   "source": "GitHub Search API",
   "source_note": "自动发现仅生成待核验线索，不代表赛事官方身份、奖项或结果。",
@@ -29,7 +29,7 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-08-30T10:13:42Z",
-      "pushed_at": "2026-12-23T19:55:13Z",
+      "pushed_at": "2026-12-24T19:52:06Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -39,15 +39,60 @@
       "source_type": "github-search"
     },
     {
-      "id": "1493767641",
-      "title": "gempal007/tailreceipt-solana-scout",
-      "url": "https://github.com/gempal007/tailreceipt-solana-scout",
-      "description": "Solana long-tail anomaly scout agent: CoinGecko Onchain data, transparent rules, evidence receipts. Built for Superteam Long Tail AI Agents hackathon.",
-      "owner": "gempal007",
+      "id": "1497118915",
+      "title": "langchain-hackathon-team/career-pipeline-agent",
+      "url": "https://github.com/langchain-hackathon-team/career-pipeline-agent",
+      "description": "2026 LangChain Personal Agent Hackathon · Deep Agents 기반 취준 파이프라인 비서",
+      "owner": "langchain-hackathon-team",
+      "language": "Python",
+      "stars": 1,
+      "created_at": "2026-12-15T01:33:33Z",
+      "pushed_at": "2026-12-25T02:26:05Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1492117481",
+      "title": "lsszz2100/nunchi-agent",
+      "url": "https://github.com/lsszz2100/nunchi-agent",
+      "description": "눈치(Nunchi) — Deep Agents 기반 지원사업·공모전 자격 판정 비서 · 2026 LangChain Personal Agent Hackathon",
+      "owner": "lsszz2100",
       "language": "Python",
       "stars": 0,
-      "created_at": "2026-12-12T10:16:44Z",
-      "pushed_at": "2026-12-24T04:09:28Z",
+      "created_at": "2026-12-11T03:05:38Z",
+      "pushed_at": "2026-12-25T02:54:50Z",
+      "topics": [
+        "ai-agent",
+        "automation",
+        "deep-agents",
+        "hackathon",
+        "korean",
+        "langchain",
+        "llm",
+        "python"
+      ],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.301,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1492446510",
+      "title": "stynerk/today-meal",
+      "url": "https://github.com/stynerk/today-meal",
+      "description": "2026 LangChain Personal Agent Hackathon",
+      "owner": "stynerk",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-12-11T09:20:40Z",
+      "pushed_at": "2026-12-25T02:24:42Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -65,7 +110,7 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-09-03T07:53:55Z",
-      "pushed_at": "2026-12-23T23:47:35Z",
+      "pushed_at": "2026-12-24T23:39:14Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -83,8 +128,51 @@
       "language": "Python",
       "stars": 1,
       "created_at": "2026-08-28T14:32:47Z",
-      "pushed_at": "2026-12-23T23:49:29Z",
+      "pushed_at": "2026-12-24T23:40:35Z",
       "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1509850400",
+      "title": "ArcherStride/offibf",
+      "url": "https://github.com/ArcherStride/offibf",
+      "description": "An Experimental AI Options Trading Pipeline powered by Groq (Llama 3.3 70B) & Alpaca Paper Trading API. Built as a Proof-of-Concept for the Alpaca AI Trading Agents Hackathon (28 Aug – 4 Sept 2026). · 📡 https://194-242-56-10.sslip.io/m/gh",
+      "owner": "ArcherStride",
+      "language": "TypeScript",
+      "stars": 0,
+      "created_at": "2026-12-24T08:43:37Z",
+      "pushed_at": "2026-12-24T08:43:42Z",
+      "topics": [],
+      "matched_queries": [
+        "agent hackathon"
+      ],
+      "score": 15.19,
+      "status": "unverified",
+      "source_type": "github-search"
+    },
+    {
+      "id": "1254019926",
+      "title": "AvishManiar21/SentinelOps-MemNexus",
+      "url": "https://github.com/AvishManiar21/SentinelOps-MemNexus",
+      "description": "Autonomous SRE & DevOps Memory Agent - Google Cloud Rapid Agent Hackathon (MongoDB Atlas Track)",
+      "owner": "AvishManiar21",
+      "language": "Python",
+      "stars": 0,
+      "created_at": "2026-05-30T03:46:13Z",
+      "pushed_at": "2026-12-24T23:39:53Z",
+      "topics": [
+        "gemini-api",
+        "google-cloud",
+        "hacka",
+        "mongo",
+        "sre-agent",
+        "vertex-ag"
+      ],
       "matched_queries": [
         "agent hackathon"
       ],
@@ -101,7 +189,7 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-12-23T03:19:08Z",
-      "pushed_at": "2026-12-23T04:01:49Z",
+      "pushed_at": "2026-12-24T12:44:15Z",
       "topics": [
         "agent-orchestration",
         "ai-agents",
@@ -120,60 +208,6 @@
       "source_type": "github-search"
     },
     {
-      "id": "1509142945",
-      "title": "forcescreenconceal83/asguzk",
-      "url": "https://github.com/forcescreenconceal83/asguzk",
-      "description": "Agentic options-income overlay for existing portfolios — Alpaca AI Trading Agents Hackathon Track 04 · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "owner": "forcescreenconceal83",
-      "language": null,
-      "stars": 0,
-      "created_at": "2026-12-23T19:30:00Z",
-      "pushed_at": "2026-12-23T19:30:02Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1230745404",
-      "title": "halo0213/APUCLCS_LCW_Testing",
-      "url": "https://github.com/halo0213/APUCLCS_LCW_Testing",
-      "description": "Healthcare AI Agent Hackathon",
-      "owner": "halo0213",
-      "language": null,
-      "stars": 0,
-      "created_at": "2026-05-06T09:26:00Z",
-      "pushed_at": "2026-12-23T16:57:30Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1509022594",
-      "title": "kkkr1484/card2close",
-      "url": "https://github.com/kkkr1484/card2close",
-      "description": "Visiting card → qualified lead on Kipps.AI Contacts + WhatsApp agent (Kipps.AI Agentic Hackathon S2, Sales track)",
-      "owner": "kkkr1484",
-      "language": "JavaScript",
-      "stars": 0,
-      "created_at": "2026-12-23T17:43:19Z",
-      "pushed_at": "2026-12-23T17:48:08Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
       "id": "1496857425",
       "title": "nidhijain1706/Cosmicraft-AI-Agents-Hackathon-2026",
       "url": "https://github.com/nidhijain1706/Cosmicraft-AI-Agents-Hackathon-2026",
@@ -182,7 +216,7 @@
       "language": "TypeScript",
       "stars": 0,
       "created_at": "2026-12-14T20:14:25Z",
-      "pushed_at": "2026-12-23T22:00:29Z",
+      "pushed_at": "2026-12-24T20:20:09Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -200,7 +234,7 @@
       "language": "Python",
       "stars": 0,
       "created_at": "2026-08-28T18:26:54Z",
-      "pushed_at": "2026-12-23T23:48:24Z",
+      "pushed_at": "2026-12-24T23:40:02Z",
       "topics": [],
       "matched_queries": [
         "agent hackathon"
@@ -210,38 +244,20 @@
       "source_type": "github-search"
     },
     {
-      "id": "1509163335",
-      "title": "speedalchemistremain/gsngtd",
-      "url": "https://github.com/speedalchemistremain/gsngtd",
-      "description": "Agentic options-income overlay for existing portfolios — Alpaca AI Trading Agents Hackathon Track 04 · 📡 https://194-242-56-10.sslip.io/m/gh",
-      "owner": "speedalchemistremain",
-      "language": "Python",
+      "id": "1510252313",
+      "title": "stivenschwanz/intelligence-arena",
+      "url": "https://github.com/stivenschwanz/intelligence-arena",
+      "description": "Interactive AI agent competition and optimization benchmark prototype.",
+      "owner": "stivenschwanz",
+      "language": "JavaScript",
       "stars": 0,
-      "created_at": "2026-12-23T19:49:24Z",
-      "pushed_at": "2026-12-23T19:49:36Z",
-      "topics": [],
-      "matched_queries": [
-        "agent hackathon"
-      ],
-      "score": 15.19,
-      "status": "unverified",
-      "source_type": "github-search"
-    },
-    {
-      "id": "1497854939",
-      "title": "aqomalab/y2a_perov_tea_lca",
-      "url": "https://github.com/aqomalab/y2a_perov_tea_lca",
-      "description": "Paper2Cost: an AI agent that estimates the factory cost of perovskite solar cells from research papers (Year-2 project A, XMUM AI Agent Competition 2026)",
-      "owner": "aqomalab",
-      "language": "HTML",
-      "stars": 0,
-      "created_at": "2026-12-15T13:52:02Z",
-      "pushed_at": "2026-12-16T02:59:36Z",
+      "created_at": "2026-12-24T14:50:13Z",
+      "pushed_at": "2026-12-24T18:27:12Z",
       "topics": [],
       "matched_queries": [
         "AI agent competition"
       ],
-      "score": 14.412,
+      "score": 15.19,
       "status": "unverified",
       "source_type": "github-search"
     }
